@@ -1,0 +1,6 @@
+Sonar/
+__pycache__/
+*.pyc
+.env
+.scannerwork/
+*.db
